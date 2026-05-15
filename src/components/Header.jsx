@@ -1,3 +1,4 @@
+import { Menu, X } from "lucide-react";
 import { useState } from "react";
 
 
@@ -21,9 +22,56 @@ const Header = () => {
             {/*logo*/}
         <div className="text-white text-3xl font-black cursor-pointer"> 
             PORTFOLIO <span className="text-primary">.</span>
-            </div>
-           
          </div>
+           <nav className="hidden md:flex items-center gap-10">
+              <ul className="flex gap-8">
+                { menuItems.map((item)=>(
+                    <li key={item.name}>
+                        <button className="text-gray-300 text-base font-medium transition-colors hover:text-white" onClick={()=> scrollToSection(item.href)}>
+                          {item.name}
+                        </button>
+                    </li>
+                ))}
+              </ul>
+                <button className="rounded-lg text-base font-semibold transition-all  bg-primary hover:bg-primary/90 text-white px-6 py-2.5" onClick={()=> scrollToSection('#hire')}>
+                 Hire Me
+                </button>
+           </nav>
+           {/* Mobile menu */}
+           <button onClick={()=> setIsMenuOpen(!isMenuOpen)}
+             className="md:hidden text-white">
+             {isMenuOpen ? <X size={32}/> : <Menu size={32}/>}
+           </button>
+          </div>
+            {isMenuOpen && (
+                <div className="fixed inset-0 bg-black/60 backdrop-blur-sm md:hidden "
+                 onClick={()=> setIsMenuOpen(false)}>
+                </div>
+            )}
+            <div className={`fixed top-0 right-0 h-full w-80 bg-[#111827] z-50 transition-transform duration-300
+                 md:hidden ${
+                    isMenuOpen ? 'translate-x-0' : 'translate-x-full'
+                 } p-8 flex flex-col
+                `}>
+                    <button onClick={()=>setIsMenuOpen(false)} className="self-end text-white mb-10 ">
+                        <X size={32}/>
+                    </button>
+                 <ul className="flex flex-col gap-8">
+                    {menuItems.map((item)=>(
+                        <li key={item.name}>
+                            <button className="text-white text-xl font-semibold hover:text-primary transition-colors" onClick={()=> scrollToSection(item.href)}>
+                                {item.name}
+                            </button>
+                        </li>
+                    ))}
+                    <li  className="pt-6">
+                       <button className="w-full bg-primary text-white py-4 rounded-xl text-lg font-bold"
+                        onClick={()=> scrollToSection('#hire')}>
+                          Hire Me
+                       </button>
+                    </li>
+                 </ul>
+            </div>
        </header>
     );
 };
