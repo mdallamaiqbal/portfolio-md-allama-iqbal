@@ -8,7 +8,7 @@ const Header = () => {
         {name:'About', href:'#about'},
         {name:'Skills', href:'#skills'},
         {name:'Projects', href:'#projects'},
-        {name:'Contact', href:'#contact'},
+        {name:'Education', href:'#education'},
     ];
     const scrollToSection = (href)=>{
         setIsMenuOpen(false);
@@ -33,8 +33,8 @@ const Header = () => {
                     </li>
                 ))}
               </ul>
-                <button className="rounded-lg text-base font-semibold transition-all  bg-primary hover:bg-primary/90 text-white px-6 py-2.5" onClick={()=> scrollToSection('#hire')}>
-                 Hire Me
+                <button className="rounded-lg text-base font-semibold transition-all  bg-primary hover:bg-primary/90 text-white px-6 py-2.5" onClick={()=> scrollToSection('#contact')}>
+                   Contact Me
                 </button>
            </nav>
            {/* Mobile menu */}
@@ -66,8 +66,8 @@ const Header = () => {
                     ))}
                     <li  className="pt-6">
                        <button className="w-full bg-primary text-white py-4 rounded-xl text-lg font-bold"
-                        onClick={()=> scrollToSection('#hire')}>
-                          Hire Me
+                        onClick={()=> scrollToSection('#contact')}>
+                          Contact Me
                        </button>
                     </li>
                  </ul>
