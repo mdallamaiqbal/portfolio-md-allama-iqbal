@@ -38,7 +38,6 @@ I'm a passionate **MERN Stack Developer** who enjoys building modern, scalable, 
 
 ### Tools
 
-* Git
 * GitHub
 * VS Code
 * Postman
@@ -61,19 +60,6 @@ A collaborative startup idea-sharing platform where users can discover, share, a
 ### 🤝 KeenKeeper
 
 A relationship management platform that helps users organize contacts, track interactions, categorize relationships, and maintain meaningful personal connections.
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" height="170"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight"/>
-</p>
 
 ---
 
